@@ -18,9 +18,9 @@
 -- See https://wiki.hypr.land/configuring/core/monitors/
 hl.monitor({
     output   = "",
-    mode     = "preferred",
+    mode     = "1920x1080",
     position = "auto",
-    scale    = "",
+    scale    = "1.0",
 })
 
 
@@ -73,7 +73,7 @@ hl.config({
         gaps_in  = 3,
         gaps_out = 6,
 
-        border_size = 3,
+        border_size = 5,
 
         col = {
             active_border   = { colors = {"rgba(49a0c0ff)", "rgba(be8690ff)", "rgba(c5c5c5ff)", "rgba(be8690ff)", "rgba(49a0c0ff)"}, angle = 90 },
@@ -90,7 +90,7 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 5,
+        rounding       = 1,
         rounding_power = 2,
 
         -- Change transparency of focused and unfocused windows
